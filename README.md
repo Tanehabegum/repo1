@@ -1,4 +1,5 @@
 # repo1
 This is my Git repository.
 <br>
-Author-Taneha
+Author-Taneha (its me)
+
